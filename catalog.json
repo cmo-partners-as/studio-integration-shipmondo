@@ -1,0 +1,15 @@
+{
+  "slug": "shipmondo",
+  "name": "Shipmondo shipments and labels",
+  "category": "shipping",
+  "summary": "Shipmondo API v3 in Node.js: list carriers and products, find service points, quote, book a shipment and save the label.",
+  "usedIn": [
+    "Badstueshop"
+  ],
+  "language": "Node.js",
+  "needs": [
+    "SHIPMONDO_API_USER",
+    "SHIPMONDO_API_KEY"
+  ],
+  "deployable": false
+}
